@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Lost &amp; Found</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="index.html" class="logo">Campus<span>Find</span></a>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="items.html">Browse Items</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Lost something on campus? Find it here.</h1>
+    <p>Report a lost item, post something you found, and let the owner contact you.</p>
+    <a href="#report" class="btn">Report an item</a>
+    <a href="items.html" class="btn btn-light">Browse items</a>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><strong id="lostCount">0</strong>Items still lost</div>
+    <div class="stat"><strong id="foundCount">0</strong>Items found, waiting for owner</div>
+    <div class="stat"><strong id="claimedCount">0</strong>Items returned to owners</div>
+  </div>
+
+  <h2>How it works</h2>
+  <div class="stats">
+    <div class="stat"><b>1. Report</b>Fill the form below with item details and your contact.</div>
+    <div class="stat"><b>2. Search</b>Use the Browse page and filter by type or category.</div>
+    <div class="stat"><b>3. Connect</b>Contact the poster, verify the item and collect it.</div>
+  </div>
+
+  <h2 id="report">Report an item</h2>
+  <div class="form-box">
+    <div class="success-msg" id="successMsg">Report saved. <a href="items.html">View it on the Browse page</a>.</div>
+    <form id="reportForm" novalidate>
+      <div class="radio-row">
+        <label><input type="radio" name="type" value="lost" checked> I lost an item</label>
+        <label><input type="radio" name="type" value="found"> I found an item</label>
+      </div>
+
+      <label for="itemName">Item name</label>
+      <input type="text" id="itemName" placeholder="e.g. Black wallet">
+      <div class="error" id="itemNameError"></div>
+
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="">-- Select category --</option>
+        <option>Wallet</option><option>ID Card</option><option>Electronics</option>
+        <option>Keys</option><option>Books</option><option>Clothing</option><option>Other</option>
+      </select>
+      <div class="error" id="categoryError"></div>
+
+      <label for="location">Place lost / found</label>
+      <input type="text" id="location" placeholder="e.g. Library, 2nd floor">
+      <div class="error" id="locationError"></div>
+
+      <label for="date">Date</label>
+      <input type="date" id="date">
+      <div class="error" id="dateError"></div>
+
+      <label for="description">Description</label>
+      <textarea id="description" rows="3" placeholder="Colour, brand, marks, what is inside..."></textarea>
+      <div class="error" id="descriptionError"></div>
+
+      <label for="contact">Your name and contact</label>
+      <input type="text" id="contact" placeholder="e.g. Rohan - 9876543210">
+      <div class="error" id="contactError"></div>
+
+      <button type="submit" class="btn">Submit report</button>
+    </form>
+  </div>
+</main>
+
+<footer>Campus Lost &amp; Found &copy; 2026 | Web Development Mini-Project</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
